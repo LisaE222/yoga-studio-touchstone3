@@ -29,3 +29,11 @@ button { background:var(--forest); color:var(--cream); border:2px solid var(--fo
 button[type=reset] { background:var(--cream); color:var(--forest); }
 footer p { margin:0; }
 @media (min-width:768px) { nav ul { flex-direction:row; justify-content:center; flex-wrap:wrap; } main { flex-direction:row; align-items:flex-start; padding:2.5rem; gap:2rem; } main > section { flex:1; padding:2rem; } main > section:only-child { flex-basis:100%; } form { max-width:48rem; } }
+
+/* Touchstone 4 interactive controls */
+.interactive-panel { border:2px solid var(--forest); }
+#recommendation { margin-top:1rem; padding:1rem; background:var(--sage); border-radius:.4rem; }
+#preference-status,#interest-status,#form-status { font-weight:bold; }
+.field-error { display:block; font-weight:bold; color:#8b2424; }
+.field-error:empty { display:none; }
+[aria-invalid="true"] { outline:2px solid #8b2424; }
